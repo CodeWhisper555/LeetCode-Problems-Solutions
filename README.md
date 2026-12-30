@@ -9,3 +9,15 @@ This repository contains my solutions to various [LeetCode](https://leetcode.com
 
 ## Note
 All solutions are written for learning and practice purposes. Feel free to browse through the code!
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+|  |
+| ------- |
+| [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+## Greedy
+|  |
+| ------- |
+| [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+<!---LeetCode Topics End-->
