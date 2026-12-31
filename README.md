@@ -31,6 +31,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | [1380-lucky-numbers-in-a-matrix](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1773-count-items-matching-a-rule](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1773-count-items-matching-a-rule) |
 | [2553-separate-the-digits-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
+| [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 ## Simulation
 |  |
 | ------- |
@@ -39,4 +40,8 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 <!---LeetCode Topics End-->
