@@ -24,4 +24,12 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1791-find-center-of-star-graph) |
+## Array
+|  |
+| ------- |
+| [2553-separate-the-digits-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
+## Simulation
+|  |
+| ------- |
+| [2553-separate-the-digits-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
 <!---LeetCode Topics End-->
