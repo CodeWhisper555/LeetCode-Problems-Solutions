@@ -28,6 +28,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 ## Array
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1773-count-items-matching-a-rule](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1773-count-items-matching-a-rule) |
 | [2553-separate-the-digits-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
@@ -36,10 +37,12 @@ All solutions are written for learning and practice purposes. Feel free to brows
 ## Simulation
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [2553-separate-the-digits-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
 ## Matrix
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
 ## Bit Manipulation
 |  |
