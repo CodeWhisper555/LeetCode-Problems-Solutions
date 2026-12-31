@@ -31,6 +31,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | [0059-spiral-matrix-ii](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0078-subsets) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1773-count-items-matching-a-rule](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1773-count-items-matching-a-rule) |
 | [2553-separate-the-digits-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
@@ -50,6 +51,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0078-subsets) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 ## Database
 |  |
@@ -83,4 +85,8 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0075-sort-colors) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
