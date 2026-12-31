@@ -44,4 +44,8 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
+## Database
+|  |
+| ------- |
+| [0196-delete-duplicate-emails](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0196-delete-duplicate-emails) |
 <!---LeetCode Topics End-->
