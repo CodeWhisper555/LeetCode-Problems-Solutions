@@ -20,4 +20,8 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
