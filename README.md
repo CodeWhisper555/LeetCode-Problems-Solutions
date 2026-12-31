@@ -51,6 +51,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | [0196-delete-duplicate-emails](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0196-delete-duplicate-emails) |
 | [0584-find-customer-referee](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0595-big-countries) |
+| [1148-article-views-i](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1148-article-views-i) |
 ## Prefix Sum
 |  |
 | ------- |
