@@ -39,6 +39,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | [2161-partition-array-according-to-given-pivot](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2553-separate-the-digits-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
+| [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Simulation
@@ -78,6 +79,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Two Pointers
 |  |
 | ------- |
