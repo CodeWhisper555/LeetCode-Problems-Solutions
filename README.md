@@ -120,4 +120,20 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+## Tree
+|  |
+| ------- |
+| [0099-recover-binary-search-tree](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0099-recover-binary-search-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0099-recover-binary-search-tree](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0099-recover-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0099-recover-binary-search-tree](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0099-recover-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0099-recover-binary-search-tree](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0099-recover-binary-search-tree) |
 <!---LeetCode Topics End-->
