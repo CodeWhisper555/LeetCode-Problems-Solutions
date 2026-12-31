@@ -34,6 +34,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | [0078-subsets](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0078-subsets) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1773-count-items-matching-a-rule](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1773-count-items-matching-a-rule) |
+| [2545-sort-the-students-by-their-kth-score](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2553-separate-the-digits-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -48,6 +49,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | [0059-spiral-matrix-ii](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
+| [2545-sort-the-students-by-their-kth-score](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -77,6 +79,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0075-sort-colors) |
+| [2545-sort-the-students-by-their-kth-score](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
 ## Quicksort
 |  |
 | ------- |
