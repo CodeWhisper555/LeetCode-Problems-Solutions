@@ -16,6 +16,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+| [1773-count-items-matching-a-rule](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1773-count-items-matching-a-rule) |
 ## Greedy
 |  |
 | ------- |
@@ -27,6 +28,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 ## Array
 |  |
 | ------- |
+| [1773-count-items-matching-a-rule](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1773-count-items-matching-a-rule) |
 | [2553-separate-the-digits-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2553-separate-the-digits-in-an-array) |
 ## Simulation
 |  |
