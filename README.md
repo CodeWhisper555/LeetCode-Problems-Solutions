@@ -111,6 +111,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 ## Math
 |  |
 | ------- |
+| [0507-perfect-number](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0507-perfect-number) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Number Theory
 |  |
