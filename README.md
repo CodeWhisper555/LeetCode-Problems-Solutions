@@ -132,8 +132,13 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [0099-recover-binary-search-tree](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0099-recover-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0278-first-bad-version) |
 ## Binary Tree
 |  |
 | ------- |
 | [0099-recover-binary-search-tree](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0099-recover-binary-search-tree) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
