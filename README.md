@@ -25,6 +25,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1791-find-center-of-star-graph) |
 ## Array
 |  |
@@ -129,6 +130,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [0099-recover-binary-search-tree](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0099-recover-binary-search-tree) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -142,4 +144,16 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0278-first-bad-version) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
