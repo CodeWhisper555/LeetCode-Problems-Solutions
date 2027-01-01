@@ -21,6 +21,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 ## Greedy
 |  |
 | ------- |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 ## Graph Theory
 |  |
@@ -34,6 +35,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | [0073-set-matrix-zeroes](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0078-subsets) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1773-count-items-matching-a-rule](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1773-count-items-matching-a-rule) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -81,6 +83,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0073-set-matrix-zeroes) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Two Pointers
