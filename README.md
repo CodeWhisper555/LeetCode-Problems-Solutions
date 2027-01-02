@@ -17,6 +17,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | ------- |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1773-count-items-matching-a-rule](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1773-count-items-matching-a-rule) |
+| [1796-second-largest-digit-in-a-string](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Greedy
 |  |
@@ -86,6 +87,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
+| [1796-second-largest-digit-in-a-string](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 ## Two Pointers
