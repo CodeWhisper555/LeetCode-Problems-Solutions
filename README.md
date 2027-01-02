@@ -32,6 +32,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0015-3sum) |
 | [0059-spiral-matrix-ii](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0075-sort-colors) |
@@ -93,11 +94,13 @@ All solutions are written for learning and practice purposes. Feel free to brows
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0075-sort-colors) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0075-sort-colors) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
 ## Quicksort
