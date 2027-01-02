@@ -38,6 +38,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | [0075-sort-colors](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0078-subsets) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1773-count-items-matching-a-rule](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1773-count-items-matching-a-rule) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -88,6 +89,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1796-second-largest-digit-in-a-string](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
@@ -96,12 +98,14 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | ------- |
 | [0015-3sum](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0075-sort-colors) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0075-sort-colors) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
 ## Quicksort
 |  |
@@ -146,6 +150,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | ------- |
 | [0099-recover-binary-search-tree](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0099-recover-binary-search-tree) |
 | [0278-first-bad-version](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0278-first-bad-version) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Binary Tree
 |  |
 | ------- |
