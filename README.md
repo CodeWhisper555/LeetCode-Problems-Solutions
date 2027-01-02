@@ -34,6 +34,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [0015-3sum](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0015-3sum) |
+| [0031-next-permutation](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0031-next-permutation) |
 | [0059-spiral-matrix-ii](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0075-sort-colors) |
@@ -100,6 +101,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [0015-3sum](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0015-3sum) |
+| [0031-next-permutation](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0189-rotate-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
