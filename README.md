@@ -15,6 +15,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 ## String
 |  |
 | ------- |
+| [1408-string-matching-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1408-string-matching-in-an-array) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1773-count-items-matching-a-rule](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1773-count-items-matching-a-rule) |
 | [1796-second-largest-digit-in-a-string](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
@@ -40,6 +41,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
+| [1408-string-matching-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1408-string-matching-in-an-array) |
 | [1773-count-items-matching-a-rule](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1773-count-items-matching-a-rule) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -171,4 +173,8 @@ All solutions are written for learning and practice purposes. Feel free to brows
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## String Matching
+|  |
+| ------- |
+| [1408-string-matching-in-an-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1408-string-matching-in-an-array) |
 <!---LeetCode Topics End-->
