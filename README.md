@@ -38,6 +38,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | [0073-set-matrix-zeroes](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0078-subsets) |
+| [0189-rotate-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0189-rotate-array) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
@@ -100,6 +101,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 | ------- |
 | [0015-3sum](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0189-rotate-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Sorting
@@ -128,6 +130,7 @@ All solutions are written for learning and practice purposes. Feel free to brows
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0189-rotate-array) |
 | [0507-perfect-number](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/0507-perfect-number) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/CodeWhisper555/LeetCode-Problems-Solutions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Number Theory
